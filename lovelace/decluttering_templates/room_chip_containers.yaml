@@ -3,8 +3,6 @@ living_room_chips:
     type: grid
     columns: 3
     cards:
-      - type: grid
-        cards: []
       - type: custom:decluttering-card
         template: television_chip
         variables:
@@ -30,6 +28,11 @@ living_room_chips:
         variables:
           - entity: light.globe_light
           - icon: phu:ikea-fado
+      - type: custom:decluttering-card
+        template: light_chip
+        variables:
+          - entity: light.christmas_tree
+          - icon: mdi:pine-tree
 bedroom_chips:
   card:
     type: grid
