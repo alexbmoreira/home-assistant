@@ -2,3 +2,16 @@
     - name: "Problem Plants"
       state: >-
         {{ states.plant | selectattr('state', 'eq', 'problem') | list | count }}
+- switch:
+    - name: "All Lights"
+      default_entity_id: switch.all_lights
+      state: >-
+        {{ states.light | selectattr('state', 'eq', 'on') | list | count > 0 }}
+      turn_on:
+        - action: light.turn_on
+          target:
+            entity_id: all
+      turn_off:
+        - action: light.turn_off
+          target:
+            entity_id: all

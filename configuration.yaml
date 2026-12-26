@@ -7,7 +7,7 @@ frontend:
   themes: !include_dir_merge_named themes
   extra_module_url:
     - "/local/button-card-loader.js"
-    - "/hacsfiles/kiosk-mode/kiosk-mode.js"
+    - "/local/community/kiosk-mode/kiosk-mode.js"
 
 automation: !include automations.yaml
 light: !include lights.yaml
@@ -24,7 +24,7 @@ spotcast:
   country: CA
 
 lovelace:
-  mode: yaml
+  resource_mode: yaml
   dashboards:
     mobile-home:
       mode: yaml
@@ -33,36 +33,34 @@ lovelace:
       icon: mdi:home
       show_in_sidebar: false
   resources:
-    - url: /hacsfiles/lovelace-mushroom/mushroom.js
+    - url: /local/community/lovelace-mushroom/mushroom.js
       type: module
-    - url: /hacsfiles/kiosk-mode/kiosk-mode.js
+    - url: /local/community/kiosk-mode/kiosk-mode.js
       type: module
-    - url: /hacsfiles/Bubble-Card/bubble-card.js
+    - url: /local/community/Bubble-Card/bubble-card.js
       type: module
-    - url: /hacsfiles/lovelace-card-mod/card-mod.js
+    - url: /local/community/lovelace-card-mod/card-mod.js
       type: module
-    - url: /hacsfiles/decluttering-card/decluttering-card.js
+    - url: /local/community/decluttering-card/decluttering-card.js
       type: module
-    - url: /hacsfiles/lovelace-hourly-weather/hourly-weather.js
+    - url: /local/community/lovelace-hourly-weather/hourly-weather.js
       type: module
-    - url: /hacsfiles/lovelace-horizon-card/lovelace-horizon-card.js
+    - url: /local/community/lovelace-horizon-card/lovelace-horizon-card.js
       type: module
-    - url: /hacsfiles/custom-brand-icons/custom-brand-icons.js
+    - url: /local/community/custom-brand-icons/custom-brand-icons.js
       type: module
-    - url: /hacsfiles/lovelace-flower-card/flower-card.js
+    - url: /local/community/mini-media-player/mini-media-player-bundle.js
       type: module
-    - url: /hacsfiles/mini-media-player/mini-media-player-bundle.js
+    - url: /local/community/android-tv-card/universal-remote-card.min.js
       type: module
-    - url: /hacsfiles/android-tv-card/universal-remote-card.min.js
+    - url: /local/community/mini-graph-card/mini-graph-card-bundle.js
       type: module
-    - url: /hacsfiles/mini-graph-card/mini-graph-card-bundle.js
+    - url: /local/community/vertical-stack-in-card/vertical-stack-in-card.js
       type: module
-    - url: /hacsfiles/vertical-stack-in-card/vertical-stack-in-card.js
+    - url: /local/community/lovelace-layout-card/layout-card.js
       type: module
-    - url: /hacsfiles/lovelace-layout-card/layout-card.js
+    - url: /local/community/lovelace-navbar-card/navbar-card.js
       type: module
-    - url: /hacsfiles/lovelace-navbar-card/navbar-card.js
-      type: module
-    - url: /hacsfiles/advanced-camera-card/advanced-camera-card.js
+    - url: /local/community/advanced-camera-card/advanced-camera-card.js
       type: module
 
