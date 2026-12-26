@@ -70,6 +70,15 @@ living_room_page:
           layout: horizontal
           icon: mdi:led-strip-variant
           entity: light.tv_leds
+        - type: divider
+        - type: custom:mushroom-entity-card
+          entity: light.christmas_tree
+          name: Christmas Tree
+          icon: mdi:pine-tree
+          icon_color: amber
+          layout: horizontal
+          tap_action:
+            action: toggle
       card_mod:
         style: |
           ha-card {

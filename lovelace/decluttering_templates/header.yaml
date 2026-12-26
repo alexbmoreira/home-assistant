@@ -49,9 +49,6 @@ header:
         if (entity.state == "home") return "Welcome home.";
         else return "See you later.";
       ]]]
-    tap_action:
-      action: navigate
-      navigation_path: settings
     state_not:
       - value: home
         styles:
@@ -81,24 +78,13 @@ header:
               - width: 40px
               - height: 40px
               - border-radius: 10px
-      one:
-        card:
-          type: custom:decluttering-card
-          template: pic
-          variables:
-            - show_label: true
-            - entity: |
-                [[[
-                  if (user.name == "Alex") return "person.pascale";
-                  else return "person.alex";
-                ]]]
     styles:
       card:
         - background: none
         - box-shadow: none
         - border: none
       grid:
-        - grid-template-areas: '"pic n one" "pic l one"'
+        - grid-template-areas: '"pic n n" "pic l l"'
         - grid-template-rows: min-content min-content min-content
         - grid-template-columns: 50px 1fr 50px
         - grid-column-gap: 12px
